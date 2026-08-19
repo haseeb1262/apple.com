@@ -1,0 +1,478 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#navbar {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 11px 0px;
+  font-family:
+    SF Pro Text,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: rgba(0, 0, 0, 0.8);
+}
+
+#navbar li {
+  list-style: none;
+  font-size: 10px;
+}
+
+#section1 {
+  height: 450px;
+  width: 100%;
+  background-image: url("./images/1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#section1 h1 {
+  margin-top: 12px;
+  color: rgba(29, 29, 31);
+  font-size: 46px;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-weight: 550;
+}
+
+#section1 h3 {
+  color: rgba(57, 57, 59);
+  font-size: 20px;
+  font-weight: 400;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+  margin-top: 4px;
+}
+
+.btn1 {
+  margin-top: 6px;
+  background-color: rgb(0, 113, 227);
+  color: white;
+  font-size: 17px;
+  font-weight: 400;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  cursor: pointer;
+  min-width: 28px;
+  padding: 11px 21px;
+  border-radius: 100px;
+  border: none;
+}
+
+#section2 {
+  margin-top: 16px;
+  height: 450px;
+  width: 100%;
+  background-image: url("./images/2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#section2 h1 {
+  font-size: 56px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+#section2 h3 {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.btnGro {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn2 {
+  background: transparent;
+  color: rgba(0, 102, 204, 1);
+  font-size: 17px;
+  font-weight: 400;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  cursor: pointer;
+  min-width: 28px;
+  padding: 9px 20px;
+  border-radius: 100px;
+  border: 1.5px solid rgba(0, 102, 204, 1);
+}
+
+.btn2:hover {
+  border: none;
+  color: white;
+  background-color: rgb(0, 113, 227);
+}
+
+#section3 {
+  margin-top: 15px;
+  height: 450px;
+  width: 100%;
+  background-image: url("./images/3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#section3 h1 {
+  font-size: 56px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+#section3 h3 {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 15px;
+}
+
+.box1 {
+  margin-top: 15px;
+  height: 450px;
+  width: 50%;
+  background-image: url("./images/4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.box2 {
+  margin-top: 15px;
+  height: 450px;
+  width: 50%;
+  background-image: url("./images/5.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.box1 h1 {
+  font-size: 56px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+.box1 h3 {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.box2 h1 {
+  font-size: 56px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+.box2 h3 {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.container2 {
+  display: flex;
+  gap: 15px;
+}
+
+.box3 {
+  margin-top: 15px;
+  height: 450px;
+  width: 50%;
+  background-image: url("./images/6.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.box4 {
+  margin-top: 15px;
+  height: 450px;
+  width: 50%;
+  background-image: url("./images/7.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+}
+
+.box3 h1 {
+  font-size: 56px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+.box3 h3 {
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.box4 h1 {
+  font-size: 50px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+.box4 h3 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.container3 {
+  display: flex;
+  gap: 15px;
+}
+
+.box5 {
+  margin-top: 15px;
+  height: 450px;
+  width: 50%;
+  background-image: url("./images/8.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.box6 {
+  margin-top: 15px;
+  height: 450px;
+  width: 50%;
+  background-image: url("./images/9.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: rgb(0, 0, 0);
+}
+
+.box5 h1 {
+  font-size: 50px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+.box5 h3 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.box6 h1 {
+  font-size: 50px;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  word-spacing: 0.5px;
+  margin-top: 15px;
+}
+
+.box6 h3 {
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.007em;
+  font-family:
+    SF Pro Display,
+    SF Pro Icons,
+    Helvetica Neue,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.entertain {
+    margin-top: 20px;
+  display: flex;
+flex-direction: column;
+background-color: #f5f5f7;
+  font-size: 17px;
+  font-weight: 400;
+  font-family:
+    "SF Pro Text", "SF Pro Icons", "Helvetica Neue", "Helvetica", "Arial",
+    sans-serif;
+}
+
+
+footer {
+    background-color: #f5f5f7;
+    padding: 30px 65px;
+    font-family: Arial, sans-serif;
+    color: #6e6e73;
+}
+
+.footer-text {
+    font-size: 12px;
+    line-height: 1.5;
+    border-bottom: 1px solid #d2d2d7;
+    padding-bottom: 20px;
+}
+
+.footer-text p {
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding-top: 20px;
+}
+
+.column {
+    flex: 1;
+}
+
+.column h4 {
+    color: #1d1d1f;
+    font-size: 12px;
+    margin: 0 0 12px;
+}
+
+.column p {
+    font-size: 12px;
+    margin: 0 0 10px;
+} 
